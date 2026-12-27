@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sorty</title>
+<link rel="icon" href="../icons/icon32.png">
+<link rel="stylesheet" href="../shared/base.css">
+<link rel="stylesheet" href="app.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<aside class="rail">
+<a class="brand" href="#/"><img src="../icons/icon48.png" alt="" width="32" height="32"><span>Sorty</span></a>
+<nav id="nav" aria-label="Main"></nav>
+</aside>
+<div class="page">
+<header class="bar" id="bar">
+<label class="search"><span class="sr">Search saved items</span><input class="input" id="search" type="search" placeholder="Search saved items" autocomplete="off"><kbd>/</kbd></label>
+<button class="btn main" id="add-link" type="button">Add by link</button>
+</header>
+<main id="view" tabindex="-1"></main>
+</div>
+<div id="dock" hidden></div>
+<div id="toasts" role="status" aria-live="polite"></div>
+</body>
+</html>
